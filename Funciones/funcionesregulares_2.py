@@ -1,0 +1,3 @@
+import FuncionesIrregulares
+
+FuncionesIrregulares.numeroinvertido(132)
